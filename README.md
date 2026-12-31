@@ -1,6 +1,6 @@
 # pTermini 1.0.0
 
-[English documentation](docs/en/index.rst) · [中文文档](docs/zh/index.rst)
+[English documentation](https://ptermini.readthedocs.io/en/stable/) · [中文文档](https://ptermini.readthedocs.io/en/stable/zh/index.html)
 
 pTermini expands a target FASTA with candidate protein termini from UniProt annotations and optional Open-pFind results. The Windows GUI (`gui/`) launches `pTermini.exe` from the same folder. The CLI and database builder are in `cli/`.
 
