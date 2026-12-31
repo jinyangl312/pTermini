@@ -1,0 +1,10 @@
+<header class="guide-head">
+  <div class="trail"><a href="index.html">pTermini</a> <span class="version-tag">{{ release }}</span>
+    {% if pagename != 'index' %}<span class="crumb">{{ title|striptags|e }}</span>{% endif %}
+  </div>
+  <nav class="languages" aria-label="{{ '选择语言' if zh else 'Language' }}">
+    <a lang="en" hreflang="en" href="{{ '../' if zh else '' }}{{ pagename }}.html" {% if not zh %}aria-current="page"{% endif %}>English</a>
+    <span aria-hidden="true">/</span>
+    <a lang="zh-CN" hreflang="zh-CN" href="{{ '' if zh else 'zh/' }}{{ pagename }}.html" {% if zh %}aria-current="page"{% endif %}>中文</a>
+  </nav>
+</header>

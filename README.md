@@ -1,6 +1,6 @@
 # pTermini 1.0.0
 
-English · [中文](#中文)
+[English documentation](docs/en/index.rst) · [中文文档](docs/zh/index.rst)
 
 pTermini expands a target FASTA with candidate protein termini from UniProt annotations and optional Open-pFind results. The Windows GUI (`gui/`) launches `pTermini.exe` from the same folder. The CLI and database builder are in `cli/`.
 
@@ -12,7 +12,7 @@ cargo build --release --locked --manifest-path cli/Cargo.toml --target-dir targe
 .\target\release\pTermini.exe --help
 ```
 
-Keep `pTermini-GUI.exe`, `pTermini.exe` and `pFind.cfg` together in `target/release` or copy all three to another folder. For UniProt alone, select **Skip pFind** in the GUI. This is the CLI default. See the [documentation](docs/index.rst).
+Keep `pTermini-GUI.exe`, `pTermini.exe` and `pFind.cfg` together in `target/release` or copy all three to another folder. For UniProt alone, select **Skip pFind** in the GUI. This is the CLI default.
 
 [MIT License](LICENSE)
 
@@ -28,6 +28,6 @@ cargo build --release --locked --manifest-path cli/Cargo.toml --target-dir targe
 .\target\release\pTermini.exe --help
 ```
 
-构建后，`target/release` 中会生成 `pTermini-GUI.exe`、`pTermini.exe` 和 `pFind.cfg`。移至其他目录时，请一起复制这三个文件。只用 UniProt 时，在图形界面选择 **Skip pFind**；命令行默认即为此模式。见[中文使用文档](docs/index.rst#index-zh)。
+构建后，`target/release` 中会生成 `pTermini-GUI.exe`、`pTermini.exe` 和 `pFind.cfg`。移至其他目录时，请一起复制这三个文件。只用 UniProt 时，在图形界面选择 **Skip pFind**；命令行默认即为此模式。
 
 [MIT 许可证](LICENSE)

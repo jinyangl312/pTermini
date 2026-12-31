@@ -1,0 +1,7 @@
+<footer>
+  <nav class="page-turn" aria-label="{{ '翻页' if zh else 'Page navigation' }}">
+    {% if prev %}<a rel="prev" href="{{ prev.link|e }}"><small>← {{ _('Previous') }}</small>{{ prev.title|striptags|e }}</a>{% endif %}
+    {% if next %}<a rel="next" href="{{ next.link|e }}"><small>{{ _('Next') }} →</small>{{ next.title|striptags|e }}</a>{% endif %}
+    {% if not next %}<a class="to-home" href="index.html">{{ _('Home') }} ↑</a>{% endif %}
+  </nav>
+</footer>

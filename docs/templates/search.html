@@ -1,0 +1,17 @@
+{% extends 'layout.html' %}
+{% set title = _('Search') %}
+{% block scripts %}
+  {{ super() }}
+  <script src="_static/searchtools.js"></script>
+  <script src="_static/language_data.js"></script>
+  <script src="searchindex.js"></script>
+{% endblock %}
+{% block body %}
+  <h1>{{ '搜索文档' if zh else 'Search documentation' }}</h1>
+  <form role="search" action="search.html" method="get" class="search-page">
+    <input name="q" type="search" aria-label="{{ _('Search docs') }}" placeholder="{{ '例如：建库、注释、输出' if zh else 'Try annotations, report or output' }}" required>
+    <button type="submit">{{ _('Search') }}</button>
+  </form>
+  <noscript>{{ '请开启 JavaScript 以使用离线搜索。' if zh else 'Enable JavaScript to search these files offline.' }}</noscript>
+  <div id="search-results" aria-live="polite"></div>
+{% endblock %}
